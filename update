@@ -2,7 +2,7 @@
   {
     "name": "اسم",
     "text": "برای دانلود نسخه جدید کلیک کن",
-    "update": true,
+    "update": false,
     "link": "لینک",
     "mode": true
   }
